@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YOUR BRAND — Data Labeling & Annotation Services</title>
+  <meta name="description" content="Human-in-the-loop data labeling for vision, NLP, audio, and 3D with QA, SLAs, and secure workflows." />
+  <meta property="og:title" content="YOUR BRAND — Data Labeling & Annotation Services" />
+  <meta property="og:description" content="High‑quality, affordable labeling for CV, NLP, Audio & 3D. Fast turnaround. QA included." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --card: #111218;
+      --muted: #a0a8b7;
+      --txt: #e6e9ef;
+      --brand: #0ea5e9;  /* sky-500 */
+      --accent: #22c55e; /* green-500 */
+      --warn: #f59e0b;   /* amber-500 */
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+      color: var(--txt); background: radial-gradient(1200px 800px at 80% -10%, #0b395b33, transparent), var(--bg);
+      letter-spacing: .2px; -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--brand); text-decoration: none; }
+    .container { width: min(1100px, 92%); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; backdrop-filter: saturate(140%) blur(10px);
+      background: #0b0c10cc; border-bottom: 1px solid #1b1d29; z-index: 50;
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+    .badge { font-size: 12px; color: #0ea5e9; background: #0ea5e915; padding: 2px 8px; border-radius: 999px; border: 1px solid #0ea5e93a; }
+    .menu { display: flex; gap: 18px; align-items: center; }
+    .btn { display:inline-flex; gap: 8px; align-items:center; padding: 10px 14px; border-radius: 999px; border: 1px solid #2a2f3f; background:#121522; color: var(--txt); box-shadow: var(--shadow);
+           transition:.2s transform, .2s box-shadow; }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 16px 40px rgba(0,0,0,.45); }
+    .btn.primary { background: linear-gradient(135deg, #0ea5e9, #22c55e); border: none; color: #071118; font-weight: 700; }
+
+    /* Hero */
+    .hero { padding: 72px 0 36px; }
+    .hero .grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 24px; }
+    .card { background: linear-gradient(180deg, #131625, #0f1320); border: 1px solid #23283b; border-radius: var(--radius); box-shadow: var(--shadow); }
+    .p24 { padding: 24px; }
+    h1 { font-size: clamp(28px, 4vw, 48px); line-height:1.15; margin: 0 0 10px; letter-spacing:.3px; }
+    .lead { color: var(--muted); font-size: 18px; margin-bottom: 18px; }
+    .kpis { display:grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-top: 18px; }
+    .kpi { background:#0c1020; border:1px solid #1d2131; padding: 12px; border-radius: 12px; text-align:center; }
+    .kpi b { font-size: 20px; }
+    .hero-img { height: 100%; background: radial-gradient(600px 400px at 20% 0%, #22c55e22, transparent), url('https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=1600') center/cover no-repeat; border-radius: var(--radius); border:1px solid #23283b; }
+
+    /* Sections */
+    section { padding: 42px 0; }
+    h2 { font-size: 28px; margin: 0 0 12px; }
+    .muted { color: var(--muted); }
+    .grid3 { display:grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid2 { display:grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .service { padding: 18px; border:1px solid #23283b; border-radius: 14px; background:#0e1221; }
+    .service h3 { margin: 0 0 6px; font-size: 18px; }
+    .list { margin: 10px 0 0 0; padding: 0 0 0 18px; }
+    .pill { display:inline-block; padding: 4px 10px; border-radius:999px; background:#0ea5e920; border:1px solid #0ea5e93a; font-size: 12px; margin: 4px 6px 0 0; }
+
+    /* Pricing */
+    .pricing { display:grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+    .price-card { background:#0f1322; border:1px solid #23283b; border-radius:14px; padding: 22px; }
+    .price { font-size: 28px; margin: 8px 0; }
+
+    /* Footer */
+    footer { padding: 24px 0 60px; color: #9098a8; }
+
+    /* Mobile */
+    @media (max-width: 920px){ .hero .grid, .grid3, .grid2, .pricing { grid-template-columns: 1fr; } .menu { display:none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.77 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z" stroke="#0ea5e9"/></svg>
+        <span>YOUR BRAND</span>
+        <span class="badge">Data Labeling</span>
+      </div>
+      <nav class="menu">
+        <a href="#services">Services</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#portfolio">Samples</a>
+        <a href="#contact" class="btn">Contact</a>
+        <a href="#contact" class="btn primary">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="grid">
+        <div class="card p24">
+          <h1>Human‑in‑the‑loop <span style="color:var(--brand)">Data Labeling</span> — fast, accurate, affordable</h1>
+          <p class="lead">Computer Vision • NLP • Audio • 3D / Point Clouds. We deliver production‑grade labels with multi‑stage QA and clear SLAs. Ideal for research, MVPs, or scaling pipelines.</p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin:14px 0 6px">
+            <a class="btn primary" href="#contact">Start a Project</a>
+            <a class="btn" href="#portfolio">See Samples</a>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><b>1 week</b><div class="muted">Typical Turnaround(depends on datasize)</div></div>
+            <div class="kpi"><b>3‑Tier</b><div class="muted">QA & Review</div></div>
+            <div class="kpi"><b>ISO‑style</b><div class="muted">Security Practices</div></div>
+          </div>
+        </div>
+        <div class="hero-img" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="container">
+        <h2>Services</h2>
+        <p class="muted">Choose task types or mix & match for complex projects.</p>
+        <div class="grid3">
+          <div class="service">
+            <h3>Computer Vision</h3>
+            <ul class="list">
+              <li>Bounding boxes / Polygons / Keypoints</li>
+              <li>Semantic & instance segmentation</li>
+              <li>Object tracking, video event tagging</li>
+            </ul>
+            <div style="margin-top:8px">
+              <span class="pill">Roboflow</span><span class="pill">Label Studio</span><span class="pill">COCO/VOC</span>
+            </div>
+          </div>
+          <div class="service">
+            <h3>NLP & Text</h3>
+            <ul class="list">
+              <li>Entity tagging / Relations / Coreference</li>
+              <li>Sentiment & intent classification</li>
+              <li>RAG / instruction data curation</li>
+            </ul>
+            <div style="margin-top:8px">
+              <span class="pill">JSONL</span><span class="pill">SpaCy</span><span class="pill">HuggingFace</span>
+            </div>
+          </div>
+          <div class="service">
+            <h3>Audio & 3D</h3>
+            <ul class="list">
+              <li>Audio transcription & diarization</li>
+              <li>Point cloud part segmentation</li>
+              <li>3D boxes / mesh tagging</li>
+            </ul>
+            <div style="margin-top:8px">
+              <span class="pill">WAV/FLAC</span><span class="pill">.ply/.pcd</span><span class="pill">ShapeNet</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKFLOW -->
+    <section id="workflow">
+      <div class="container">
+        <h2>Workflow & QA</h2>
+        <div class="grid2">
+          <div class="card p24">
+            <ol class="list">
+              <li><b>Scoping:</b> define tasks, schema, and SLAs.</li>
+              <li><b>Pilot:</b> label 50–200 items to calibrate guidelines.</li>
+              <li><b>Production:</b> trained labelers with <i>double‑blind</i> overlap.</li>
+              <li><b>QA:</b> 3‑tier review (self‑check → peer → expert).</li>
+              <li><b>Delivery:</b> versioned datasets + audit reports.</li>
+            </ol>
+          </div>
+          <div class="card p24">
+            <ul class="list">
+              <li>Agreement metrics: IoU, F1, Cohen’s κ</li>
+              <li>Spot checks, gold‑set injections, drift alerts</li>
+              <li>Secure access: NDA, least‑privilege, private repos</li>
+              <li>Formats: COCO, YOLO, Pascal VOC, JSONL, CSV, PLY</li>
+              <li>Integrations: GDrive, S3, Label Studio API</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing">
+      <div class="container">
+        <h2>Pricing</h2>
+        <p class="muted">Transparent estimates; volume discounts available.</p>
+        <div class="pricing">
+          <div class="price-card">
+            <div class="badge">Starter</div>
+            <div class="price">$0.12–$0.35 / image</div>
+            <ul class="list">
+              <li>Boxes / Tags</li>
+              <li>Basic QA</li>
+              <li>48–96h turnaround</li>
+            </ul>
+          </div>
+          <div class="price-card" style="border-color:#2dd4bf">
+            <div class="badge">Pro</div>
+            <div class="price">$0.6–$2 / item</div>
+            <ul class="list">
+              <li>Polygons / Segmentation</li>
+              <li>Double‑blind QA</li>
+              <li>24–72h turnaround</li>
+            </ul>
+          </div>
+          <div class="price-card">
+            <div class="badge">3D & Custom</div>
+            <div class="price">Ask for quote</div>
+            <ul class="list">
+              <li>Point clouds / Mesh</li>
+              <li>Schema & tooling setup</li>
+              <li>Dedicated PM</li>
+            </ul>
+          </div>
+        </div>
+        <p class="muted" style="margin-top:8px">* Final pricing depends on task complexity, guidelines quality, and required throughput.</p>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO / SAMPLES -->
+    <section id="portfolio">
+      <div class="container">
+        <h2>Sample Work</h2>
+        <p class="muted">A few anonymized examples. Replace with your own before going live.</p>
+        <div class="grid3">
+          <div class="card p24"><b>Polygon Segmentation</b><br/>
+            <img alt="sample1" style="width:100%;border-radius:10px;margin-top:8px" src="assets/yolo.jpg" />
+          </div>
+          <div class="card p24"><b>Keypoint / Pose</b><br/>
+            <img alt="sample2" style="width:100%;border-radius:10px;margin-top:8px" src="assets/3dpoints_edge.png" />
+          </div>
+          <div class="card p24"><b>Point Cloud Parts</b><br/>
+            <img alt="sample3" style="width:100%;border-radius:10px;margin-top:8px" src="assets/3dpoints_part.png" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <h2>Contact & Quote</h2>
+        <div class="grid2">
+          <div class="card p24">
+            <p class="muted">Tell us about your dataset (type, size), labeling schema, and deadline. We'll reply with a pilot plan and quote.</p>
+            <!-- Replace action with your Formspree endpoint or another form backend -->
+            <form id="quoteForm" action="https://formspree.io/f/your-form-id" method="POST">
+              <div style="display:grid; gap:10px; grid-template-columns: 1fr 1fr;">
+                <input name="name" placeholder="Name" required style="padding:10px;border-radius:10px;border:1px solid #2a2f3f;background:#0c1020;color:var(--txt)">
+                <input name="email" placeholder="Email" type="email" required style="padding:10px;border-radius:10px;border:1px solid #2a2f3f;background:#0c1020;color:var(--txt)">
+              </div>
+              <input name="company" placeholder="Company (optional)" style="margin-top:10px;padding:10px;border-radius:10px;border:1px solid #2a2f3f;background:#0c1020;color:var(--txt)">
+              <select name="task" style="margin-top:10px;padding:10px;border-radius:10px;border:1px solid #2a2f3f;background:#0c1020;color:var(--txt)">
+                <option>Computer Vision</option>
+                <option>NLP / Text</option>
+                <option>Audio</option>
+                <option>3D / Point Cloud</option>
+                <option>Mixed</option>
+              </select>
+              <textarea name="details" rows="6" placeholder="Describe your task, volume, label schema, tools, and timeline…" style="margin-top:10px;padding:10px;border-radius:10px;border:1px solid #2a2f3f;background:#0c1020;color:var(--txt)"></textarea>
+              <button class="btn primary" type="submit" style="margin-top:12px;">Request Quote</button>
+              <p class="muted" style="font-size:12px;margin-top:6px">Or email: <a href="mailto:hello@yourbrand.com">zuoxvwang@gmail.com</a></p>
+            </form>
+          </div>
+          <div class="card p24">
+            <h3>Why teams choose us</h3>
+            <ul class="list">
+              <li><b>Accuracy first:</b> multi‑stage QA + gold‑set checks</li>
+              <li><b>Secure by default:</b> NDA, private repos, least‑privilege</li>
+              <li><b>Flexible tooling:</b> we adapt to your stack (Label Studio, CVAT, custom)</li>
+              <li><b>Clear SLAs:</b> throughput & quality targets you can track</li>
+              <li><b>Research‑friendly:</b> we handle edge cases & iterate with you</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div>© <span id="year"></span> labelwang</div>
+      <div>
+        <a href="#" class="muted">Privacy</a>
+        <span class="muted" style="margin:0 8px">·</span>
+        <a href="#" class="muted">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Simple client-side email guard
+    document.getElementById('quoteForm')?.addEventListener('submit', function(e){
+      const email = this.querySelector('input[name="email"]').value || '';
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+        e.preventDefault(); alert('Please enter a valid email.');
+      }
+    });
+  </script>
+
+  <!--
+  HOW TO DEPLOY ON GITHUB PAGES
+  1) Replace text placeholders (YOUR BRAND, hello@yourbrand.com, pricing, samples, etc.)
+  2) Create a public repo named <your-username>.github.io
+  3) Add this file as index.html at the root of that repo and push
+  4) In Settings → Pages, ensure Source is "Deploy from a branch" (main).
+  5) Visit https://<your-username>.github.io after a few minutes.
+
+  Custom domain: add CNAME file with your domain and set DNS CNAME to <your-username>.github.io
+  Contact form: create a Formspree form and replace action URL above
+  -->
+</body>
+</html>
